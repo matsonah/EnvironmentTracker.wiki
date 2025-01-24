@@ -1,0 +1,3 @@
+Welcome to the EnvironmentTracker wiki!
+
+I pulled data from [the Mesonet](https://mesonet.agron.iastate.edu/cgi-bin/request/coop.py?network=IACLIMATE&stations=IA2364&year1=1950&month1=1&day1=1&year2=2025&month2=1&day2=24&vars%5B%5D=high&vars%5B%5D=highc&vars%5B%5D=low&vars%5B%5D=lowc&vars%5B%5D=precipmm&vars%5B%5D=snow&vars%5B%5D=era5land_soilt4_avg&vars%5B%5D=era5land_soilm4_avg&vars%5B%5D=era5land_soilm1m_avg&what=view&delim=comma&gis=no&scenario_year=2024).
